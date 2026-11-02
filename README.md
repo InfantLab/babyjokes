@@ -1,7 +1,7 @@
 # BabyJokes
 
 > [!WARNING]
-> **This project is deprecated and no longer maintained.** Its video and audio processing has been replaced by [VideoAnnotator](https://github.com/InfantLab/VideoAnnotator), with [Video Annotation Viewer](https://github.com/InfantLab/video-annotation-viewer) for reviewing the results. The code below is kept for reference only. The **data** section is current.
+> **This project is deprecated and no longer maintained.** Its video and audio processing has been replaced by [VideoAnnotator](https://github.com/InfantLab/VideoAnnotator), which includes a built-in viewer for reviewing the results. The code below is kept for reference only. The **data** section is current.
 
 This repo held the original toolkit for analysing, processing and visualising the BabyJokes videos, including video, audio and annotation workflows.
 
