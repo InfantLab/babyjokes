@@ -1,6 +1,9 @@
 # BabyJokes
 
-A toolkit for analyzing, processing, and visualizing baby joke data, including video, audio, and annotation workflows. This project supports both local and containerized development using Conda and pip, and is designed for cross-platform compatibility.
+> [!WARNING]
+> **This project is deprecated and no longer maintained.** Its video and audio processing has been replaced by [VideoAnnotator](https://github.com/InfantLab/VideoAnnotator), with [Video Annotation Viewer](https://github.com/InfantLab/video-annotation-viewer) for reviewing the results. The code below is kept for reference only. The **data** section is current.
+
+This repo held the original toolkit for analysing, processing and visualising the BabyJokes videos, including video, audio and annotation workflows.
 
 ## Data
 
@@ -21,18 +24,22 @@ The videos analysed here are now openly available. They are 2019–2020 webcam r
 
 > Addyman, C. (2026). *BabyJokes: infants and parents playing laughter games at home (Lookit 2019–2020)* [Data set]. Databrary. https://doi.org/10.17910/B7.2013
 
-## Quick Start
+## Original toolkit (deprecated)
+
+These instructions are for the old code. For new work, use [VideoAnnotator](https://github.com/InfantLab/VideoAnnotator).
+
+### Quick Start
 
 - For most users, the easiest way to get started is with our dev container or Conda environment.
 - For detailed setup instructions, troubleshooting, and advanced configuration, see the [Installation.md](docs/Installation.md) page.
 
-## Features
+### Features
 - Video and audio processing
 - Data annotation and visualization
 - Jupyter notebooks for analysis
 - Support for both local and containerized workflows
 
-## Documentation
+### Documentation
 - [Installation & Setup Guide](docs/Installation.md)
 - [Troubleshooting](Troubleshooting.md)
 - [Data Formats](data/Data Formats.md)
