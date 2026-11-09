@@ -11,7 +11,7 @@ The videos analysed here are now openly available. They are 2019–2020 webcam r
 
 | Set | Clips | Sessions | Access | Where |
 |---|---|---|---|---|
-| Public | 390 | 26 | Open, CC BY 4.0 | Zenodo: [10.5281/zenodo.23808042](https://doi.org/10.5281/zenodo.23808042) |
+| Public | 390 | 26 | Open, CC BY 4.0 | Zenodo: [10.5281/zenodo.23808041](https://doi.org/10.5281/zenodo.23808041) |
 | Scientific (includes the public set) | 1,380 | 90 | Authorised Databrary researchers | Databrary: [10.17910/B7.2013](https://doi.org/10.17910/B7.2013) |
 
 - **Which set:** each family chose how their video could be shared, and that choice decides which set its clips are in. Sessions without permission to share are not released.
@@ -20,7 +20,7 @@ The videos analysed here are now openly available. They are 2019–2020 webcam r
 
 ### Citing the data
 
-> Addyman, C. (2026). *BabyJokes: webcam videos of infants and parents playing laughter games at home (Lookit, public set)* (Version 1.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.23808042
+> Addyman, C. (2026). *BabyJokes: webcam videos of infants and parents playing laughter games at home (Lookit, public set)* [Data set]. Zenodo. https://doi.org/10.5281/zenodo.23808041
 
 > Addyman, C. (2026). *BabyJokes: infants and parents playing laughter games at home (Lookit 2019–2020)* [Data set]. Databrary. https://doi.org/10.17910/B7.2013
 
